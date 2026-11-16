@@ -405,6 +405,7 @@ def monta(arquivo: pathlib.Path) -> pathlib.Path:
 <meta name="description" content="{d["descricao"]}">
 <link rel="canonical" href="{canonical}">
 <meta name="robots" content="{robots}">
+<meta name='impact-site-verification' value='44204c82-fa83-493a-9a6a-28790d1b80a4'>
 {chave_meta}
 
 <link rel="icon" href="/favicon.ico" sizes="any">
