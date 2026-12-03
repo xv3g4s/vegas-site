@@ -90,5 +90,7 @@
   Cache-Control: no-cache, must-revalidate
 /politica-de-privacidade/
   Cache-Control: no-cache, must-revalidate
+/termos-de-uso/
+  Cache-Control: no-cache, must-revalidate
 /404.html
   Cache-Control: no-cache, must-revalidate

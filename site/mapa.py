@@ -171,10 +171,11 @@ ARTIGOS = [
 # Grupo F — conversao e transparencia
 DIAGNOSTICO = Pag("/diagnostico/", "Diagnóstico gratuito", "/#diagnostico", publicada=True, prioridade="0.9")
 PRIVACIDADE = Pag("/politica-de-privacidade/", "Política de privacidade", publicada=True, prioridade="0.3")
+TERMOS = Pag("/termos-de-uso/", "Termos de uso", publicada=True, prioridade="0.3")
 
 TODAS = ([HOME, SOBRE, METODO, CONTATO, SERVICOS] + SERVICOS_FILHOS +
          [SEGMENTOS] + SEGMENTOS_FILHOS + [RESULTADOS] + CASES +
-         [BLOG] + ARTIGOS + [DIAGNOSTICO, PRIVACIDADE])
+         [BLOG] + ARTIGOS + [DIAGNOSTICO, PRIVACIDADE, TERMOS])
 
 # ------------------------------------------------------------------ menu ---
 # (item, filhos). Filhos viram submenu no desktop e lista recuada no mobile.

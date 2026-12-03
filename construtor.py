@@ -169,7 +169,11 @@ def rodape():
     </div>
     <div class="rodape-fim">
       <span>© {date.today().year} {m['nome']} — marketing para restaurantes e delivery.</span>
-      <a href="{link(mapa.PRIVACIDADE.destino)}">Política de privacidade</a>
+      <span>
+        <a href="{link(mapa.PRIVACIDADE.destino)}">Política de privacidade</a>
+        ·
+        <a href="{link(mapa.TERMOS.destino)}">Termos de uso</a>
+      </span>
     </div>
   </div>
 </footer>
