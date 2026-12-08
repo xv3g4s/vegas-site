@@ -1,0 +1,24 @@
+# Publica no cPanel da HostGator a cada push na main (#177 do cockpit).
+# Ferramenta, backup e volta-atrás: https://github.com/xv3g4s/deploy-sites-cpanel
+# Pasta no cPanel: ~/vegasaceleradora.com.br (lida do cPanel). Substitui o deploy manual do .cpanel.yml.
+# Segredos do repo: CPANEL_HOST, CPANEL_USER, CPANEL_TOKEN.
+name: Publicar no cPanel
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: publicar o HEAD da main ou voltar o último deploy
+        type: choice
+        options: [publicar, voltar]
+        default: publicar
+jobs:
+  cpanel:
+    uses: xv3g4s/deploy-sites-cpanel/.github/workflows/publicar.yml@main
+    with:
+      dominio: vegasaceleradora.com.br
+      pasta: public
+      caminhos: "/ metodo/ contato/ blog/"
+      acao: ${{ inputs.acao || 'publicar' }}
+    secrets: inherit
